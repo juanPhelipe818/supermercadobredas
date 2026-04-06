@@ -1,0 +1,198 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Supermercado Bredas - Nova Crixás</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css" rel="stylesheet">
+    <style>
+        @import url('https://fonts.googleapis.com/css2?family=Poppins:wght@400;600;800;900&display=swap');
+        
+        body { 
+            font-family: 'Poppins', sans-serif; 
+            background-color: #f9fafb; 
+        }
+
+        .highlight-text {
+            background: linear-gradient(180deg, transparent 60%, #fef08a 40%);
+            display: inline;
+        }
+
+        /* Animação suave de flutuar */
+        @keyframes float {
+            0% { transform: translateY(0px); }
+            50% { transform: translateY(-10px); }
+            100% { transform: translateY(0px); }
+        }
+        .animate-float {
+            animation: float 4s ease-in-out infinite;
+        }
+    </style>
+</head>
+<body>
+
+    <!-- Aviso do Topo -->
+    <div class="bg-yellow-400 text-yellow-900 text-center py-2 text-sm font-bold tracking-wide">
+        <i class="fas fa-truck mr-2"></i> ENTREGAS RÁPIDAS EM TODA NOVA CRIXÁS - GO
+    </div>
+
+    <!-- Cabeçalho -->
+    <header class="bg-red-600 text-white sticky top-0 z-50 shadow-lg">
+        <div class="container mx-auto px-4 py-4 flex justify-between items-center">
+            <div class="flex items-center gap-3">
+                <div class="bg-white text-red-600 rounded-full w-10 h-10 flex items-center justify-center shadow-inner">
+                    <i class="fas fa-shopping-basket text-xl"></i>
+                </div>
+                <div>
+                    <h1 class="text-2xl font-black tracking-tighter leading-none">BREDAS</h1>
+                    <span class="text-xs text-red-200 font-semibold tracking-widest uppercase">Supermercado</span>
+                </div>
+            </div>
+            
+            <a href="https://wa.me/5562999999999?text=Olá,%20gostaria%20de%20fazer%20um%20pedido%20no%20Supermercado%20Bredas!" target="_blank" class="bg-green-500 hover:bg-green-600 px-5 py-2 rounded-full font-bold shadow-md transition transform hover:scale-105 flex items-center gap-2">
+                <i class="fab fa-whatsapp text-xl"></i> 
+                <span class="hidden md:inline">Pedir pelo WhatsApp</span>
+            </a>
+        </div>
+    </header>
+
+    <!-- Banner Principal da Promoção (Óleo) -->
+    <section class="relative bg-gradient-to-br from-yellow-100 to-white py-16 overflow-hidden">
+        <!-- Elementos decorativos no fundo -->
+        <div class="absolute top-0 right-0 w-64 h-64 bg-yellow-300 rounded-full mix-blend-multiply filter blur-3xl opacity-50 transform translate-x-1/2 -translate-y-1/2"></div>
+        <div class="absolute bottom-0 left-0 w-80 h-80 bg-red-200 rounded-full mix-blend-multiply filter blur-3xl opacity-50 transform -translate-x-1/2 translate-y-1/2"></div>
+
+        <div class="container mx-auto px-4 flex flex-col md:flex-row items-center justify-between relative z-10">
+            
+            <div class="md:w-3/5 text-center md:text-left mb-10 md:mb-0">
+                <span class="inline-block bg-red-100 text-red-800 border border-red-200 px-4 py-1.5 rounded-full text-xs font-bold uppercase tracking-widest mb-6">
+                    <i class="fas fa-fire text-red-500 mr-1"></i> Promoção Imperdível
+                </span>
+                
+                <h2 class="text-4xl md:text-6xl font-black text-gray-900 leading-tight mb-6">
+                    O óleo acabou mas você quer <span class="text-red-600 highlight-text">economizar?</span>
+                </h2>
+                
+                <p class="text-xl text-gray-600 mb-8 font-medium max-w-lg">
+                    Vem pro nosso supermercado <strong class="text-gray-900">Bredas</strong> na cidade de <strong class="text-gray-900">Nova Crixás Goiás</strong>, aqui você encontra de tudo!
+                </p>
+                
+                <!-- Botão de Ação que leva pro WhatsApp -->
+                <a href="https://wa.me/5562999999999?text=Oi!%20Vi%20a%20promoção%20do%20óleo%20no%20site%20e%20quero%20aproveitar!" target="_blank" class="inline-flex items-center justify-center bg-red-600 hover:bg-red-700 text-white font-bold py-4 px-10 rounded-full text-lg shadow-xl transition transform hover:-translate-y-1 hover:shadow-2xl">
+                    <i class="fab fa-whatsapp text-2xl mr-3"></i> Quero Economizar!
+                </a>
+            </div>
+
+            <!-- Imagem de Destaque -->
+            <div class="md:w-2/5 flex justify-center">
+                <div class="relative w-full max-w-sm animate-float">
+                    <!-- Fundo estilizado atrás do óleo -->
+                    <div class="absolute inset-0 bg-red-500 transform rotate-6 rounded-3xl shadow-lg"></div>
+                    <div class="absolute inset-0 bg-yellow-400 transform -rotate-3 rounded-3xl shadow-lg"></div>
+                    
+                    <!-- Container da imagem do óleo -->
+                    <div class="relative bg-white p-6 rounded-3xl shadow-2xl border-4 border-white flex flex-col items-center">
+                        <div class="absolute -top-4 -right-4 bg-red-600 text-white font-black rounded-full size-20 flex items-center justify-center border-4 border-yellow-400 shadow-xl transform rotate-12 z-20 text-center leading-none">
+                            <span class="text-sm">POR<br>APENAS</span>
+                        </div>
+                        
+                        <img src="https://images.unsplash.com/photo-1474979266404-7eaacbcd87c5?ixlib=rb-4.0.3&auto=format&fit=crop&w=400&q=80" alt="Garrafa de Óleo" class="w-48 h-64 object-cover rounded-xl mb-4 border border-gray-100">
+                        
+                        <h3 class="font-bold text-2xl text-gray-800 text-center">Óleo de Soja 900ml</h3>
+                        <p class="text-gray-500 text-sm">O menor preço de Nova Crixás!</p>
+                    </div>
+                </div>
+            </div>
+
+        </div>
+    </section>
+
+    <!-- Outros Produtos / Catálogo -->
+    <section class="container mx-auto px-4 py-16">
+        <div class="text-center mb-12">
+            <h3 class="text-3xl font-black text-gray-800 mb-2">Também em Oferta</h3>
+            <div class="w-24 h-1 bg-red-600 mx-auto rounded-full"></div>
+        </div>
+        
+        <div class="grid grid-cols-2 md:grid-cols-4 gap-4 md:gap-8">
+            
+            <!-- Produto Arroz -->
+            <div class="bg-white rounded-2xl shadow-sm border border-gray-100 overflow-hidden hover:shadow-xl transition duration-300 group">
+                <div class="h-40 bg-gray-50 p-4 flex justify-center items-center">
+                    <img src="https://images.unsplash.com/photo-1586201375761-83865001e8ac?ixlib=rb-4.0.3&auto=format&fit=crop&w=300&q=80" class="h-full object-contain group-hover:scale-110 transition duration-500" alt="Arroz">
+                </div>
+                <div class="p-5 border-t border-gray-50">
+                    <h4 class="font-bold text-gray-800 mb-1">Arroz Branco 5kg</h4>
+                    <p class="text-xs text-gray-400 mb-3">Marca Premium</p>
+                    <a href="https://wa.me/5562999999999?text=Gostaria%20de%20pedir%20o%20Arroz%20Branco%205kg" target="_blank" class="block w-full bg-yellow-400 hover:bg-yellow-500 text-yellow-900 font-bold text-center py-2 rounded-lg transition">
+                        <i class="fab fa-whatsapp mr-1"></i> Pedir
+                    </a>
+                </div>
+            </div>
+
+            <!-- Produto Feijão -->
+            <div class="bg-white rounded-2xl shadow-sm border border-gray-100 overflow-hidden hover:shadow-xl transition duration-300 group">
+                <div class="h-40 bg-gray-50 p-4 flex justify-center items-center">
+                    <img src="https://images.unsplash.com/photo-1551698618-1dfe5d97d256?ixlib=rb-4.0.3&auto=format&fit=crop&w=300&q=80" class="h-full object-contain group-hover:scale-110 transition duration-500" alt="Feijão">
+                </div>
+                <div class="p-5 border-t border-gray-50">
+                    <h4 class="font-bold text-gray-800 mb-1">Feijão Carioca 1kg</h4>
+                    <p class="text-xs text-gray-400 mb-3">Tipo 1</p>
+                    <a href="https://wa.me/5562999999999?text=Gostaria%20de%20pedir%20o%20Feijão%20Carioca%201kg" target="_blank" class="block w-full bg-yellow-400 hover:bg-yellow-500 text-yellow-900 font-bold text-center py-2 rounded-lg transition">
+                        <i class="fab fa-whatsapp mr-1"></i> Pedir
+                    </a>
+                </div>
+            </div>
+
+            <!-- Produto Açúcar -->
+            <div class="bg-white rounded-2xl shadow-sm border border-gray-100 overflow-hidden hover:shadow-xl transition duration-300 group">
+                <div class="h-40 bg-gray-50 p-4 flex justify-center items-center">
+                    <img src="https://images.unsplash.com/photo-1590080874088-eec64895b423?ixlib=rb-4.0.3&auto=format&fit=crop&w=300&q=80" class="h-full object-contain group-hover:scale-110 transition duration-500" alt="Açúcar">
+                </div>
+                <div class="p-5 border-t border-gray-50">
+                    <h4 class="font-bold text-gray-800 mb-1">Açúcar Refinado 1kg</h4>
+                    <p class="text-xs text-gray-400 mb-3">Docinho</p>
+                    <a href="https://wa.me/5562999999999?text=Gostaria%20de%20pedir%20o%20Açúcar%20Refinado%201kg" target="_blank" class="block w-full bg-yellow-400 hover:bg-yellow-500 text-yellow-900 font-bold text-center py-2 rounded-lg transition">
+                        <i class="fab fa-whatsapp mr-1"></i> Pedir
+                    </a>
+                </div>
+            </div>
+
+            <!-- Produto Café -->
+            <div class="bg-white rounded-2xl shadow-sm border border-gray-100 overflow-hidden hover:shadow-xl transition duration-300 group">
+                <div class="h-40 bg-gray-50 p-4 flex justify-center items-center">
+                    <img src="https://images.unsplash.com/photo-1608686207856-001b95cf60ca?ixlib=rb-4.0.3&auto=format&fit=crop&w=300&q=80" class="h-full object-contain group-hover:scale-110 transition duration-500" alt="Café">
+                </div>
+                <div class="p-5 border-t border-gray-50">
+                    <h4 class="font-bold text-gray-800 mb-1">Café Torrado 500g</h4>
+                    <p class="text-xs text-gray-400 mb-3">Sabor Intenso</p>
+                    <a href="https://wa.me/5562999999999?text=Gostaria%20de%20pedir%20o%20Café%20Torrado%20500g" target="_blank" class="block w-full bg-yellow-400 hover:bg-yellow-500 text-yellow-900 font-bold text-center py-2 rounded-lg transition">
+                        <i class="fab fa-whatsapp mr-1"></i> Pedir
+                    </a>
+                </div>
+            </div>
+
+        </div>
+    </section>
+
+    <!-- Rodapé -->
+    <footer class="bg-gray-900 text-gray-300 py-12">
+        <div class="container mx-auto px-4 flex flex-col items-center text-center">
+            <div class="bg-white text-red-600 rounded-full w-12 h-12 flex items-center justify-center shadow-lg mb-4">
+                <i class="fas fa-shopping-basket text-2xl"></i>
+            </div>
+            <h2 class="text-3xl font-black text-white mb-2">BREDAS</h2>
+            <p class="text-gray-400 mb-6 max-w-md">O supermercado da família em Nova Crixás - GO. Qualidade e economia lado a lado.</p>
+            
+            <div class="flex gap-4 mb-8">
+                <a href="#" class="bg-gray-800 p-3 rounded-full hover:bg-red-600 hover:text-white transition"><i class="fab fa-instagram text-xl"></i></a>
+                <a href="#" class="bg-gray-800 p-3 rounded-full hover:bg-blue-600 hover:text-white transition"><i class="fab fa-facebook-f text-xl"></i></a>
+            </div>
+            
+            <p class="text-sm text-gray-600">© 2026 Supermercado Bredas. Todos os direitos reservados.</p>
+        </div>
+    </footer>
+
+</body>
+</html>
